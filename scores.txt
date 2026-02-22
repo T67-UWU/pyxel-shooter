@@ -1,0 +1,26 @@
+Alice,100
+Bob,80
+Charlie,60
+Diana,40
+Eve,20
+tim,400
+lebron james,75
+test,1030
+gf,60
+df,60
+gf,0
+rer,0
+fd,15
+fdf,0
+fdf,0
+dff,0
+dsd,1015
+fdsfd,1015
+oe oe ,1015
+oeoe,1060
+s,1175
+sd,1000
+sds,1000
+sd,1000
+ds,1000
+xd,1000
